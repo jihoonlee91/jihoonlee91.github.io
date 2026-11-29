@@ -1,11 +1,11 @@
 {
  "source": "Garmin Connect",
- "as_of": "2026-11-21",
+ "as_of": "2026-11-28",
  "totals": {
-  "activities": 3317,
-  "hours": 3682,
-  "km": 37452,
-  "elevation_m": 359354,
+  "activities": 3320,
+  "hours": 3687,
+  "km": 37467,
+  "elevation_m": 359551,
   "since": 2017
  },
  "years": [
@@ -113,18 +113,14 @@
    "hours": {
     "swim": 43.9,
     "bike": 40.8,
-    "run": 61.0,
+    "run": 61.8,
     "row": 23.2,
     "hike": 26.8,
-    "other": 11.3
+    "other": 15.8
    }
   }
  ],
  "weeks": [
-  {
-   "start": "2025-11-24",
-   "hours": 11.2
-  },
   {
    "start": "2025-12-01",
    "hours": 4.8
@@ -328,6 +324,10 @@
   {
    "start": "2026-11-16",
    "hours": 2.7
+  },
+  {
+   "start": "2026-11-23",
+   "hours": 5.4
   }
  ],
  "disciplines": {
@@ -352,10 +352,10 @@
    "best_20min_year": 2023
   },
   "run": {
-   "activities": 844,
-   "hours": 767,
-   "km": 6433,
-   "elevation_m": 55326,
+   "activities": 845,
+   "hours": 768,
+   "km": 6441,
+   "elevation_m": 55373,
    "since": 2019,
    "longest_km": 44.4,
    "longest_year": 2021,
@@ -401,10 +401,10 @@
    "longest_year": 2022
   },
   "other": {
-   "activities": 457,
-   "hours": 485,
-   "km": 2128,
-   "elevation_m": 16306,
+   "activities": 459,
+   "hours": 489,
+   "km": 2135,
+   "elevation_m": 16456,
    "since": 2019,
    "longest_km": 218.3,
    "longest_year": 2024
