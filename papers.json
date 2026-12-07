@@ -20,10 +20,10 @@
   "tagline": "Staff ML Engineer building production ML, LLM systems, and AI agents for semiconductor engineering, with a Ph.D. in aerospace flight control",
   "bio": "I build production ML, LLM systems, and AI agents for semiconductor engineering at Samsung Electronics. Before that, my Ph.D. in aerospace engineering focused on flight control, guidance, and optimization for UAVs. The common thread is reliable decisions for complex physical systems under uncertainty.",
   "citation_stats": {
-    "updated": "Nov. 2026",
-    "citations_all": 238,
-    "citations_since_2021": 219,
-    "h_index_all": 8,
+    "updated": "Dec. 2026",
+    "citations_all": 241,
+    "citations_since_2021": 222,
+    "h_index_all": 9,
     "h_index_since_2021": 8,
     "i10_index_all": 6,
     "i10_index_since_2021": 6,
@@ -32,11 +32,11 @@
       "2019": 8,
       "2020": 9,
       "2021": 9,
-      "2022": 33,
+      "2022": 34,
       "2023": 29,
       "2024": 44,
-      "2025": 54,
-      "2026": 50
+      "2025": 53,
+      "2026": 53
     }
   },
   "education": [
@@ -200,7 +200,7 @@
       "authors": "Seokwon Lee, Jihoon Lee, Somang Lee, Hyunjin Choi, Youdan Kim, Seungkeun Kim, Jinyoung Suk",
       "venue": "IEEE Transactions on Aerospace and Electronic Systems, Vol. 55, No. 2, pp. 951-966",
       "year": 2019,
-      "citations": 87,
+      "citations": 88,
       "doi": "10.1109/TAES.2018.2867259",
       "abstract": "A guidance and control system is proposed for automatic carrier landing of an unmanned aerial vehicle (UAV). To this end, the position and attitude of the carrier is predicted by considering the sea state so that the UAV guidance loop can be compensated during the final approach phase. The landing kinematics and reference trajectory are determined using the predicted touchdown position. Nonlinear guidance and control laws are designed based on a sliding-mode control scheme to make the UAV robustly follow the reference trajectory.",
       "official_link": "https://ieeexplore.ieee.org/document/8447257/",
@@ -308,7 +308,7 @@
       "authors": "Hanna Lee, Seong-hun Kim, Jihoon Lee, Youdan Kim",
       "venue": "IEEE Transactions on Aerospace and Electronic Systems, Vol. 60, No. 5, pp. 6447-6460",
       "year": 2024,
-      "citations": 12,
+      "citations": 13,
       "doi": "10.1109/TAES.2024.3403543",
       "abstract": "A control design scheme that integrates policy-gradient-based integral reinforcement learning with an extended state observer is proposed for a morphing aircraft. A general continuous-time nonaffine system, such as a morphing aircraft, in which the morphing parameters are considered as control effectors, can be addressed by the proposed control scheme. By combining a Q-function with the policy gradient method, the optimal control problems for completely unknown and nonaffine systems can be resolved. The actor-critic parameter estimation employs the integral reinforcement learning technique. The learning-based strategy enables the prediction of optimal morphing parameters, even in the absence of a complete aerodynamic model. To estimate the disturbances derived from morphing variations, an extended state observer is designed using the knowledge of the nominal model. This approach allows for the independent design of controllers for both morphing parameters and conventional control effectors. A stability analysis shows the asymptotic stability of the closed-loop system and the optimal convergence of the Q-function. To demonstrate the effectiveness of the proposed method, a numerical simulation is performed.",
       "official_link": "https://ieeexplore.ieee.org/document/10535708/",
@@ -362,7 +362,7 @@
       "authors": "Jihoon Lee, Suwon Lee, Youngjun Lee, Youdan Kim, Yongjun Heo, Taedong Yoon",
       "venue": "IEEE Access, Vol. 9, pp. 30993-31009",
       "year": 2021,
-      "citations": 8,
+      "citations": 9,
       "doi": "10.1109/ACCESS.2021.3060061",
       "abstract": "A target tracking system with a laser rangefinder is developed, and the performance of the developed system is verified by a numerical simulation and field tests. To develop the target tracking system, appropriate coordinate systems, motion models, and estimation methods are selected, and a range filter is designed to compensate for the measurement errors of the laser rangefinder. The range filter independently processes the range measurements so that the target filter continuously produces the target information. The entire target tracking system development process is described in detail to facilitate future work of a similar nature. A scenario-based Monte Carlo simulation is performed to compare the performances of various state estimation methods. Experimental tests involving a low-speed fishing boat and a drone are performed to verify the performance and effectiveness of the proposed scheme. A separate performance analysis program with a graphical user interface is developed to analyze the simulation and field test results.",
       "official_link": "https://ieeexplore.ieee.org/document/9356604/",
@@ -558,6 +558,9 @@
       "abstract_ko": "본 연구에서는 심층신경망을 사용하여 다수의 선형시스템에 대해 자동화된 게인스케줄링을 수행하는 방법론에 대해 다룬다. 제어대상 플랫폼은 모핑항공기 단주기운동 동역학 시스템에 대한 PID 제어기를 고려하였다. 모핑항공기 동역학 시스템은 모핑 파라미터에 대한 선형 파라미터 가변 시스템으로 모델링할 수 있으며, 모핑파라미터가 변함에 따라 서로 다른 선형시스템으로 간주된다. 선형 파라미터 가변 시스템 동역학 시뮬레이터를 포함한 심층신경망 구조를 사용하여 단위계단함수 응답을 최적화하도록 학습함으로써 모핑파라미터에 따라 제어게인을 출력하는 게인스케줄러 신경망을 훈련한다. 제안한 방법론을 통해 학습된 게인스케줄러의 성능을 사람이 튜닝한 게인스케줄러와 비교한다.",
       "official_link": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11763229",
       "pdf": "papers/pdfs/2024-dnn-gain-scheduling-morphing-ko.pdf",
+      "code": [
+        {"label": "H∞ variant, MATLAB/Simulink", "url": "https://github.com/jihoonlee91/morphing-uav-hinf-learning"}
+      ],
       "theme": "Morphing-Wing Aircraft Control",
       "figures": [
         {
@@ -987,6 +990,9 @@
       "abstract": "",
       "official_link": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07188661",
       "pdf": "papers/pdfs/2017-variable-span-morphing-flight-control-design-ko.pdf",
+      "code": [
+        {"kind": "Design doc", "label": "LQR and NDI, LaTeX", "url": "https://github.com/jihoonlee91/morphing-uav-flight-control-doc"}
+      ],
       "theme": "Morphing-Wing Aircraft Control",
       "figures": [
         {

@@ -1037,8 +1037,10 @@ def link_badges(p, base="papers/pdfs/", paper_page=False):
     # Public code for the paper (papers.json "code": [{"label", "url"}]) — added
     # 2026-11-05 so readers of a paper page reach the repo directly; before this
     # the repos linked to the papers but not the other way round.
+    # Optional "kind" (default "Code") names non-code repos honestly, e.g. a
+    # LaTeX design document: "Design doc: LQR and NDI, LaTeX".
     for c in p.get("code") or []:
-        badges.append(copyable_badge(f'Code: {c["label"]}', c["url"], "badge-code", c["url"]))
+        badges.append(copyable_badge(f'{c.get("kind", "Code")}: {c["label"]}', c["url"], "badge-code", c["url"]))
     bib_path = ("../" if paper_page else "") + f'bibtex/{p["slug"]}.bib'
     bib_preview = to_bibtex(p, bibtex_key(p))
     badges.append(copyable_badge("BibTeX", bib_path, "badge-bibtex", bib_preview))

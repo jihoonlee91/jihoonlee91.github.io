@@ -44,11 +44,12 @@
   `https://jihoonlee91.github.io/`로 설정.
 - [ ] ResearchGate 프로필에 같은 홈페이지 링크 등록.
 - [ ] 편집 권한이 있는 공개 연구실·기관 프로필에서 이 사이트로 연결.
-- [ ] 모핑 UAV 관련 공개 GitHub 저장소
-  (`morphing-uav-lpv-control`, `morphing-uav-gtm-sim`, `morphing-uav-hinf-learning`,
-  `morphing-dl-gain-scheduler`, `argos-vtol-model`,
-  `morphing-uav-flight-control-doc`) 중 특정 논문과 실제로 연결되는 것이 있다면 해당
-  대응 관계를 확인. 확인 전에는 논문별 Code 링크로 추정 연결하지 않음.
+- [x] 모핑 UAV 공개 저장소 5개 ↔ 논문 대응(각 저장소 README가 밝힌 관계만, 2026-12-07):
+  `morphing-uav-lpv-control` → Sensors 2023·박사논문, `morphing-uav-jax` → Sensors 2023,
+  `morphing-uav-gtm-sim` → KSAS 2019 모델링, `morphing-uav-hinf-learning` → JKSAS 2024
+  (같은 파이프라인의 H∞ 변형 — 라벨에 "H∞ variant"로 명시),
+  `morphing-uav-flight-control-doc` → KSAS 2017S(같은 과제의 설계 문서 — `"kind": "Design doc"`).
+  비공개 저장소는 링크하지 않음. 새 공개 저장소가 생기면 README의 관계를 확인한 뒤에만 추가.
 
 ## 선택 사항
 
