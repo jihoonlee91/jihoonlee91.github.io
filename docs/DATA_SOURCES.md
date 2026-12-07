@@ -78,8 +78,15 @@ the `No Public Link Yet` state.
 
 ## Abstracts
 
-- **18 of 43** records currently contain a verified abstract.
-- **25 of 43** intentionally have a blank abstract.
+- **30 of 43** records currently contain a verified abstract.
+- **13 of 43** intentionally have a blank abstract — all short KSAS
+  conference papers (2017–2020) published only in the KSAS abstract book
+  (`한국항공우주학회 학술발표회 초록집`). Re-checked 2026-12-07: every DBpia
+  record shows `초록·키워드: 등록된 정보가 없습니다` (no abstract registered),
+  none of them is indexed in Crossref or OpenAlex, and an exact-title web
+  search found no other public copy. The full text sits behind DBpia's paywall
+  and the owner holds no separately publishable copy, so there is no
+  verifiable public abstract to quote.
 - Abstract text was accepted only from a source record tied to the exact paper
   or from the paper itself. Korean and English abstracts are preserved
   separately when both were published.

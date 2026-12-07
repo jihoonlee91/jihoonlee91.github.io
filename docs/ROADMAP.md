@@ -23,7 +23,8 @@ collaborators too, not just an academic-reader lens.
   only once there's an actual project (title, description, stack, link).
 - **Abstract coverage is 30/43 papers** — the remaining 13 short domestic
   conference papers have no abstract in the checked proceedings PDF and/or
-  official DBpia metadata, so they remain intentionally blank. A blank abstract
+  official DBpia metadata, so they remain intentionally blank (re-checked
+  2026-12-07 against DBpia, Crossref, OpenAlex and web search — still none). A blank abstract
   is preferable to a title-derived paraphrase; add one only when exact text is
   available from the paper or a record tied to that paper.
 - **Patents** — add only independently public records after applying
