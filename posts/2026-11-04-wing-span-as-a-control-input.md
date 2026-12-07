@@ -20,7 +20,7 @@ The classical answer is gain scheduling: design linear controllers at a set of o
 
 ## The trick: schedule on one part, steer with the other
 
-The aircraft model lets the left and right wingtips telescope independently. Each has a span-variation ratio, \(\eta_l\) and \(\eta_r\), between −25 % and 0 %. Instead of treating them as two separate knobs, decompose them:
+The aircraft model lets the left and right wingtips telescope independently. Each has a span-variation ratio, \(\eta_l\) and \(\eta_r\), between −25% and 0%. Instead of treating them as two separate knobs, decompose them:
 
 $$
 \eta_s = \frac{\eta_l + \eta_r}{2}, \qquad \eta_a = \frac{\eta_l - \eta_r}{2}
@@ -40,7 +40,7 @@ That one change of variables is most of the design. Each quantity now has a sing
 
 ## Building a model you can trust across the envelope
 
-The baseline is NASA's open-source Generic Transport Model (GTM-T2), a 5.5 %-scale transport aircraft with high-fidelity aerodynamics, sensors, and actuators. GTM ships with damage cases, including the loss of 25 % of the left wingtip. Read that case as "the wingtip retracted" instead of "the wingtip broke off," let both tips telescope continuously, and you get a variable-span model. Mass and center of mass vary linearly with the morphing parameters; the inertia terms vary quadratically. The model is quasi-static — the unsteady aerodynamics *during* morphing are not modeled, because the base model does not include them.
+The baseline is NASA's open-source Generic Transport Model (GTM-T2), a 5.5%-scale transport aircraft with high-fidelity aerodynamics, sensors, and actuators. GTM ships with damage cases, including the loss of 25% of the left wingtip. Read that case as "the wingtip retracted" instead of "the wingtip broke off," let both tips telescope continuously, and you get a variable-span model. Mass and center of mass vary linearly with the morphing parameters; the inertia terms vary quadratically. The model is quasi-static — the unsteady aerodynamics *during* morphing are not modeled, because the base model does not include them.
 
 LPV synthesis needs a rectangular parameter domain, but the region where GTM can trim is triangular in airspeed–altitude space: the usable speed range narrows with height. A synthetic airspeed stretches it back into a rectangle:
 

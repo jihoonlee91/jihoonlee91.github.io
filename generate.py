@@ -316,6 +316,10 @@ def render_common_head(page_path, title, description, base="", image=None, og_ty
         '<meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">',
         '<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">',
         f'<meta property="og:type" content="{og_type}">',
+        # Link-preview cards (LinkedIn, Slack, iMessage) show the site name
+        # above the title; without it they fall back to the bare hostname.
+        f'<meta property="og:site_name" content="{esc(DATA["name"])}">',
+        '<meta property="og:locale" content="en_US">',
         f'<meta property="og:title" content="{esc(title)}">',
         f'<meta property="og:description" content="{esc(description)}">',
         f'<meta property="og:url" content="{esc(url)}">',
