@@ -407,6 +407,13 @@ section h2, main > h1 {
   margin-top: 0;
 }
 
+/* The zeroed heading margin above also removed the gap between sections that
+   share a panel (Latest Writing -> Highlighted Publications), so the second
+   heading sat right on the previous list's last divider. */
+.home-panel > section + section {
+  margin-top: 2.5rem;
+}
+
 /* ---- Timeline (Home page) ---- */
 .timeline {
   list-style: none;
