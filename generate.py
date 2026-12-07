@@ -1649,12 +1649,15 @@ def _render_life_highlights(highlights):
 # only had a sentence or two each, and Rowing had no numbers at all.
 TRAINING_PATH = os.path.join(ROOT, "assets", "life", "training.json")
 # Life section title -> discipline key in training.json, plus how to say it.
+# "Logged since": {since} is when the Garmin log starts, not when the sport
+# did. "Swum since 2019" read as a contradiction next to "swimming since 2018",
+# and "Rowed since 2019" next to the Yonsei rowing years (Dec. 2026 review).
 TRAINING_SECTION_KEYS = {
-    "Cycling": ("bike", "Ridden since {since}, incl. indoor trainer"),
-    "Swimming": ("swim", "Swum since {since}, pool and open water"),
-    "Running": ("run", "Run since {since}"),
-    "Rowing": ("row", "Rowed since {since}, on water and erg"),
-    "Hiking": ("hike", "Hiked since {since}"),
+    "Cycling": ("bike", "Logged since {since}, incl. indoor trainer"),
+    "Swimming": ("swim", "Logged since {since}, pool and open water"),
+    "Running": ("run", "Logged since {since}"),
+    "Rowing": ("row", "Logged since {since}, on water and erg"),
+    "Hiking": ("hike", "Logged since {since}"),
 }
 
 
