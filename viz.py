@@ -335,6 +335,7 @@ def training_week_chart(training):
     bar_w = max(slot_w - 2, 1)
     scale = plot_h / top
     last_label_i = -99
+    n_labels = 0
     for i, w in enumerate(weeks):
         start = dt.date.fromisoformat(w["start"])
         x = margin["left"] + i * slot_w + (slot_w - bar_w) / 2
@@ -348,8 +349,12 @@ def training_week_chart(training):
         end = start + dt.timedelta(days=6)
         if (start.day == 1 or end.month != start.month) and i - last_label_i >= 4:
             month = end.month if end.month != start.month else start.month
-            svg.append(f'<text x="{x + bar_w / 2:.1f}" y="{baseline + 20}" class="viz-axis-label" text-anchor="middle">{MONTHS[month - 1]}</text>')
+            # Every other month gets "tick-minor" so phones (larger glyphs in a
+            # narrower chart) can drop it; twelve labels collided at 375px.
+            minor = " tick-minor" if n_labels % 2 else ""
+            svg.append(f'<text x="{x + bar_w / 2:.1f}" y="{baseline + 20}" class="viz-axis-label{minor}" text-anchor="middle">{MONTHS[month - 1]}</text>')
             last_label_i = i
+            n_labels += 1
     ay = baseline - avg * scale
     svg.append(f'<line x1="{margin["left"]}" y1="{ay:.1f}" x2="{_TW - margin["right"]}" y2="{ay:.1f}" class="training-avg-line"/>')
     svg.append(f'<text x="{_TW - margin["right"]}" y="{ay - 6:.1f}" class="viz-value-label training-avg-label" text-anchor="end">avg {avg:.1f} h</text>')

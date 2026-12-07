@@ -1682,6 +1682,11 @@ a.badge:hover {
   .training-charts .viz-value-label {
     font-size: 17px;
   }
+
+  /* At 17px, twelve month labels overlap ("AprMay", "SepOctNov"); keep every other one */
+  .training-charts .tick-minor {
+    display: none;
+  }
 }
 
 .scholar-search {
