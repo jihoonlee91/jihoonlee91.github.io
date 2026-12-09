@@ -1405,6 +1405,23 @@
       {
         "title": "Rowing",
         "content": "Former Yonsei University men's eight rower; still active in alumni and masters rowing events.",
+        "highlights": [
+          {
+            "value": "1st",
+            "label": "National Collegiate Rowing Championship, men's eight (4 seat), 2013"
+          }
+        ],
+        "photos": []
+      },
+      {
+        "title": "Astronomy",
+        "content": "Stargazing since the astronomy club at Sangam High School in Seoul; it carried on into a second major in astronomy at Yonsei.",
+        "highlights": [
+          {
+            "value": "B.S.",
+            "label": "Astronomy (double major), Yonsei University"
+          }
+        ],
         "photos": []
       },
       {

@@ -1623,6 +1623,7 @@ LIFE_SECTION_EMOJI = {
     "Swimming": "🏊",
     "Running": "🏃",
     "Rowing": "🚣",
+    "Astronomy": "🔭",
     "Hiking": "🥾",
     "Travel": "✈️",
     "Photography": "📷",
